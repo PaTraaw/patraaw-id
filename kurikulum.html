@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kurikulum lengkap belajar Web3 & Blockchain — 35+ modul terstruktur dengan 230+ materi dari dasar hingga smart contract dan dApp. Patraaw ID." />
+  <meta name="keywords" content="kurikulum web3, modul blockchain, belajar blockchain pemula, smart contract, solidity, dapp" />
+  <meta name="author" content="Patraaw ID — Akademi Web3" />
+  <meta property="og:title" content="Kurikulum Web3 Lengkap — 35+ Modul | Patraaw ID" />
+  <meta property="og:description" content="Lihat seluruh kurikulum pembelajaran Web3 & Blockchain. 35+ modul dengan 230+ materi terstruktur dari nol." />
+  <meta property="og:type" content="website" />
+  <title>Kurikulum Web3 Lengkap | Patraaw ID</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="stylesheet" href="style.css?v=2" />
+  <link rel="stylesheet" href="kurikulum.css?v=2" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Navigasi Utama">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Patraaw ID Homepage">
+        <span class="logo-icon"><i class="fa-solid fa-cube" aria-hidden="true"></i></span>
+        <span>Patraaw <span class="accent">ID</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="index.html#problem" class="nav-link">Masalah</a></li>
+        <li><a href="index.html#solution" class="nav-link">Solusi</a></li>
+        <li><a href="kurikulum.html" class="nav-link nav-link-active">Kurikulum</a></li>
+        <li><a href="index.html#faq" class="nav-link">FAQ</a></li>
+        <li><a href="index.html#cta" class="nav-cta-btn">Mulai Sekarang</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Mobile nav overlay -->
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+  <!-- ===== HERO KURIKULUM ===== -->
+  <section class="kurr-hero" id="kurr-hero" aria-label="Kurikulum Hero">
+    <div class="kurr-hero-bg" aria-hidden="true"></div>
+    <div class="kurr-hero-overlay" aria-hidden="true"></div>
+    <div class="hero-particles" aria-hidden="true" id="particles"></div>
+    <div class="container kurr-hero-content">
+      <div class="hero-badge" data-aos="fade-up" data-aos-duration="600">
+        <i class="fa-solid fa-map-signs" aria-hidden="true"></i>
+        <span>Kurikulum Lengkap & Terstruktur</span>
+      </div>
+      <h1 class="hero-title" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">
+        Semua yang Kamu Pelajari<br />
+        <span class="gradient-text">dalam Satu Halaman</span>
+      </h1>
+      <p class="hero-sub" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200">
+        35+ modul dengan 230+ materi, dari dasar blockchain hingga smart contract & dApp.<br class="hide-mobile" />
+        Klik modul untuk melihat daftar materi di dalamnya.
+      </p>
+      <div class="hero-stats" data-aos="fade-up" data-aos-duration="600" data-aos-delay="300" aria-label="Statistik kurikulum">
+        <div class="stat">
+          <span class="stat-num">35+</span>
+          <span class="stat-label">Modul</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat-num">230+</span>
+          <span class="stat-label">Materi</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat-num">∞</span>
+          <span class="stat-label">Akses</span>
+        </div>
+      </div>
+      <div class="hero-actions" data-aos="fade-up" data-aos-duration="600" data-aos-delay="400">
+        <a href="index.html#cta" class="btn btn-primary glow-on-hover">
+          <i class="fa-solid fa-rocket" aria-hidden="true"></i>
+          Mulai Sekarang
+        </a>
+        <a href="#curriculum-list" class="btn btn-ghost">
+          <i class="fa-solid fa-list" aria-hidden="true"></i>
+          Lihat Semua Modul
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CURRICULUM LIST SECTION ===== -->
+  <section class="section kurr-section" id="curriculum-list" aria-labelledby="curriculum-main-heading">
+    <div class="container">
+      <div class="kurr-top" data-aos="fade-up">
+        <div class="section-label">
+          <i class="fa-solid fa-book-open" aria-hidden="true"></i> Daftar Modul
+        </div>
+        <h2 class="section-title" id="curriculum-main-heading">
+          <span class="gradient-text">35+ Modul</span> yang Akan Kamu Kuasai
+        </h2>
+        <p class="section-sub">Klik pada modul manapun untuk melihat daftar materi di dalamnya. Semua tersusun dari yang paling dasar.</p>
+
+        <!-- Search & Filter -->
+        <div class="kurr-search-row" data-aos="fade-up" data-aos-delay="100">
+          <div class="kurr-search-box">
+            <i class="fa-solid fa-search" aria-hidden="true"></i>
+            <input type="search" id="searchInput" placeholder="Cari modul atau materi..." aria-label="Cari modul" autocomplete="off" />
+          </div>
+          <div class="kurr-stats-bar">
+            <span id="moduleCount" class="stat-pill"><i class="fa-solid fa-cubes"></i> <span id="countNum">49</span> Modul</span>
+            <span class="stat-pill"><i class="fa-solid fa-circle-check"></i> 230+ Materi</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Module Accordion List -->
+      <div class="kurr-list" id="curriculumList" role="list">
+        <!-- Diisi oleh kurikulum.js -->
+      </div>
+
+      <!-- Empty State -->
+      <div class="kurr-empty" id="emptyState" hidden>
+        <i class="fa-solid fa-search"></i>
+        <p>Tidak ada modul yang cocok dengan pencarianmu.</p>
+        <button class="btn btn-ghost" id="clearSearch">Reset Pencarian</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA SECTION ===== -->
+  <section class="section final-cta-section" id="cta" aria-labelledby="cta-heading">
+    <div class="cta-bg" aria-hidden="true"></div>
+    <div class="container cta-content">
+      <div class="cta-icon" data-aos="zoom-in" aria-hidden="true"><i class="fa-solid fa-rocket"></i></div>
+      <h2 class="section-title" id="cta-heading" data-aos="fade-up" data-aos-duration="600">
+        Siap menguasai semua modul ini?<br /><span class="gradient-text">Mulai sekarang juga</span>
+      </h2>
+      <p data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">Akses semua 35+ modul selamanya hanya dengan satu kali bayar. Harga spesial terbatas.</p>
+      <div class="cta-actions" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200">
+        <a href="https://wa.me/6283804272709?text=Halo%20saya%20ingin%20membeli%20Modul%20Web3%20Patraaw%20ID"
+           class="btn btn-primary btn-xl"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Mulai belajar Web3 sekarang via WhatsApp">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          Mulai Sekarang — Rp79.000
+        </a>
+        <a href="https://lynk.id/patraaw.id/7xjrg3p26x5p"
+           class="btn btn-primary btn-xl"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Mulai belajar Web3 sekarang via LynkId">
+          <i class="fa-solid fa-link" aria-hidden="true"></i>
+          Via LynkId — Rp99.000
+        </a>
+        <p class="cta-note">
+          Bayar sekali · Akses selamanya · Free update
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" aria-label="Patraaw ID Homepage">
+          <span class="logo-icon"><i class="fa-solid fa-cube" aria-hidden="true"></i></span>
+          <span>Patraaw <span class="accent">ID</span></span>
+        </a>
+        <p>Platform pembelajaran Web3 &amp; Blockchain<br />dalam Bahasa Indonesia.</p>
+      </div>
+      <div class="footer-links">
+        <nav aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="index.html#problem">Masalah</a>
+          <a href="index.html#solution">Solusi</a>
+          <a href="kurikulum.html">Kurikulum</a>
+          <a href="index.html#faq">FAQ</a>
+        </nav>
+        <p class="footer-contact">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          <a href="mailto:traa.akademi01@gmail.com">traa.akademi01@gmail.com</a>
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Patraaw ID. Hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas halaman" hidden>
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="kurikulum.js" defer></script>
+</body>
+</html>

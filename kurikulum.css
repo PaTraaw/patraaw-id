@@ -1,0 +1,375 @@
+/* ============================================================
+   KURIKULUM.CSS — Patraaw ID
+   Halaman Kurikulum Web3 — Accordion Module List
+   ============================================================ */
+
+/* ===== NAV LINK ACTIVE ===== */
+.nav-link-active {
+  background: var(--grad-main) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+  font-weight: 600 !important;
+}
+
+/* ===== HERO KURIKULUM ===== */
+.kurr-hero {
+  position: relative;
+  min-height: 85svh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding-top: 80px;
+}
+
+.kurr-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?q=80&w=2097&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center top;
+  transform: scale(1.05);
+  transition: transform 8s ease;
+}
+
+.kurr-hero:hover .kurr-hero-bg {
+  transform: scale(1.08);
+}
+
+.kurr-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom,
+      rgba(2, 8, 24, 0.6) 0%,
+      rgba(6, 14, 36, 0.8) 40%,
+      rgba(6, 14, 36, 0.94) 75%,
+      var(--navy-900) 100%
+    ),
+    linear-gradient(135deg,
+      rgba(124, 58, 237, 0.1) 0%,
+      transparent 60%,
+      rgba(37, 99, 235, 0.1) 100%
+    );
+}
+
+.kurr-hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 60px 20px 80px;
+  max-width: 760px;
+}
+
+/* ===== CURRICULUM SECTION ===== */
+.kurr-section {
+  background: linear-gradient(180deg, var(--navy-900) 0%, var(--navy-800) 100%);
+}
+
+.kurr-top {
+  margin-bottom: 48px;
+}
+
+/* ===== SEARCH ROW ===== */
+.kurr-search-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.kurr-search-box {
+  flex: 1;
+  min-width: 240px;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.kurr-search-box i {
+  position: absolute;
+  left: 16px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  pointer-events: none;
+}
+
+.kurr-search-box input {
+  width: 100%;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  padding: 13px 16px 13px 44px;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 0.93rem;
+  transition: var(--transition);
+  outline: none;
+}
+
+.kurr-search-box input::placeholder { color: var(--text-muted); }
+
+.kurr-search-box input:focus {
+  border-color: rgba(59, 130, 246, 0.5);
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+.kurr-stats-bar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.stat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  color: var(--blue-300);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* ===== CURRICULUM LIST ===== */
+.kurr-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* ===== SINGLE MODULE ITEM ===== */
+.kurr-item {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.kurr-item:hover {
+  border-color: rgba(59, 130, 246, 0.2);
+}
+
+.kurr-item.open {
+  border-color: rgba(59, 130, 246, 0.35);
+  box-shadow: 0 4px 24px rgba(59, 130, 246, 0.12);
+}
+
+/* ===== ITEM HEADER (BUTTON) ===== */
+.kurr-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-primary);
+  text-align: left;
+  transition: background var(--transition);
+}
+
+.kurr-header:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.kurr-item.open .kurr-header {
+  background: rgba(37, 99, 235, 0.06);
+  border-bottom: 1px solid rgba(59, 130, 246, 0.15);
+}
+
+.kurr-header-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.kurr-num {
+  font-family: var(--font-head);
+  font-size: 1.1rem;
+  font-weight: 900;
+  background: var(--grad-main);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  min-width: 28px;
+  flex-shrink: 0;
+}
+
+.kurr-icon-box {
+  width: 38px;
+  height: 38px;
+  background: linear-gradient(135deg, rgba(37,99,235,0.18), rgba(124,58,237,0.18));
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  border-radius: var(--radius-sm);
+  display: grid;
+  place-items: center;
+  font-size: 0.92rem;
+  color: var(--blue-300);
+  flex-shrink: 0;
+  transition: var(--transition-bounce);
+}
+
+.kurr-item.open .kurr-icon-box,
+.kurr-header:hover .kurr-icon-box {
+  background: linear-gradient(135deg, rgba(37,99,235,0.28), rgba(124,58,237,0.28));
+  border-color: rgba(59, 130, 246, 0.4);
+  transform: scale(1.08);
+}
+
+.kurr-title-wrap {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.kurr-title {
+  font-family: var(--font-head);
+  font-size: clamp(0.88rem, 2.2vw, 1.02rem);
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--text-primary);
+  white-space: normal;
+}
+
+.kurr-count {
+  font-size: 0.75rem;
+  color: var(--blue-300);
+  font-weight: 500;
+}
+
+.kurr-chevron {
+  flex-shrink: 0;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  transition: transform var(--transition);
+}
+
+.kurr-item.open .kurr-chevron {
+  transform: rotate(180deg);
+  color: var(--blue-400);
+}
+
+/* ===== ITEM BODY (COLLAPSIBLE) ===== */
+.kurr-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+}
+
+.kurr-item.open .kurr-body {
+  grid-template-rows: 1fr;
+}
+
+.kurr-body > * { overflow: hidden; }
+
+/* ===== TOPIC LIST ===== */
+.kurr-topics {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 16px 20px 0;
+  list-style: none;
+}
+
+.kurr-topic-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--glass-border);
+  transition: background var(--transition);
+}
+
+.kurr-topic-item:last-child { border-bottom: none; }
+
+.kurr-topic-item:hover {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: var(--radius-sm);
+  padding-left: 6px;
+  padding-right: 6px;
+}
+
+.topic-num {
+  font-family: var(--font-head);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--blue-400);
+  min-width: 22px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.topic-text {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+/* ===== BODY FOOTER ===== */
+.kurr-body-footer {
+  padding: 16px 20px 20px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-sm-kurr {
+  font-size: 0.82rem;
+  padding: 9px 20px;
+}
+
+/* ===== EMPTY STATE ===== */
+.kurr-empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-muted);
+}
+
+.kurr-empty i {
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+  display: block;
+  background: var(--grad-main);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.kurr-empty p {
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (min-width: 640px) {
+  .kurr-header { padding: 20px 24px; }
+  .kurr-topics { padding: 20px 24px 0; }
+  .kurr-body-footer { padding: 16px 24px 22px; }
+  .kurr-num { font-size: 1.25rem; }
+  .kurr-icon-box { width: 42px; height: 42px; font-size: 1rem; }
+}
+
+@media (min-width: 768px) {
+  .kurr-hero { min-height: 80svh; }
+  .kurr-search-row { flex-wrap: nowrap; }
+}
+
+@media (max-width: 480px) {
+  .kurr-num { display: none; }
+  .kurr-header { padding: 14px 14px; gap: 10px; }
+  .kurr-header-left { gap: 10px; }
+  .kurr-topics { padding: 12px 14px 0; }
+  .kurr-body-footer { padding: 12px 14px 16px; }
+  .kurr-title { font-size: 0.85rem; }
+  .stat-pill { font-size: 0.72rem; padding: 5px 10px; }
+}
